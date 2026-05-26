@@ -123,7 +123,7 @@ Regras de negócio:
 * Se não estiver no sistema, crie um registro novo e adicione;
 * Se estiver, atualize os dados conforme o JSON.
 
-10) Criar formulário
+### 10) Criar formulário
 
 História de Usuário:
 * Eu como Administrador
@@ -133,7 +133,7 @@ História de Usuário:
 Regras de negócio:
 
 
-11) Visualizar formulários
+### 11) Visualizar formulários
 
 História de Usuário:
 * Eu como Participante de uma turma
