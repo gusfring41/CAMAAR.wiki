@@ -6,6 +6,7 @@
 | Gustavo Alves Dias | 241020779 |
 | Pedro Marcinoni Varão Ribeiro Vieira da Rosa | 241002396 |
 | Rafael Medeiros de Alencar | 241020760 |
+| Leo | ? |
 
 **Scrum Master:** Rafael Medeiros de Alencar
 **Product Owner:** Élvis Corrêa Miranda Júnior
@@ -156,6 +157,9 @@ Regras de negócio:
 | Editar/deletar template | Gustavo | 3 |
 | Importar dados do SIGAA | Elvis | 3 |
 | Atualizar com dados do SIGAA | Elvis | 8 |
+| Criar formulário | Leo | ? |
+| Visualizar formulários | Leo | ? |
+
 
 # Política de Branching: 
 
