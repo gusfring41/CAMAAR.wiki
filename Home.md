@@ -8,7 +8,7 @@ CAMAAR wiki grupo 10
 | Gustavo Alves Dias | 241020779 |
 | Pedro Marcinoni Varão Ribeiro Vieira da Rosa | 241002396 |
 | Rafael Medeiros de Alencar | 241020760 |
-| Leo | 241032690 |
+| Leonardo Mileo Moreira Krauss Guimarães | 241032690 |
 
 **Scrum Master:** Rafael Medeiros de Alencar
 **Product Owner:** Élvis Corrêa Miranda Júnior
