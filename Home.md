@@ -1,4 +1,4 @@
-Welcome to the CAMAAR wiki!
+CAMAAR wiki grupo 10
 
 # Integrantes: 
 
