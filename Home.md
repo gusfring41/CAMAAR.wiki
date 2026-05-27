@@ -165,8 +165,8 @@ Regras de negócio:
 | Editar/deletar template | Gustavo | 3 |
 | Importar dados do SIGAA | Elvis | 3 |
 | Atualizar com dados do SIGAA | Elvis | 8 |
-| Criar formulário | Leo | 5 |
-| Visualizar formulários | Leo | 3 |
+| Criar formulário | Leonardo | 5 |
+| Visualizar formulários | Leonardo | 3 |
 
 
 # Política de Branching: 
