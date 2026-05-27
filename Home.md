@@ -8,7 +8,7 @@ CAMAAR wiki grupo 10
 | Gustavo Alves Dias | 241020779 |
 | Pedro Marcinoni Varão Ribeiro Vieira da Rosa | 241002396 |
 | Rafael Medeiros de Alencar | 241020760 |
-| Leo | ? |
+| Leo | 241032690 |
 
 **Scrum Master:** Rafael Medeiros de Alencar
 **Product Owner:** Élvis Corrêa Miranda Júnior
@@ -134,6 +134,10 @@ História de Usuário:
 * A fim de avaliar o desempenho de uma matéria
 
 Regras de negócio:
+* Apenas Administradores podem criar formulários;
+* Deve ser criado a partir de um Template existente;
+* Deve ser vinculado a uma turma e direcionado a um público alvo específico (somente docentes ou discentes);
+* É obrigatório definir uma data de início e de expiração.
 
 
 ### 11) Visualizar formulários
@@ -144,7 +148,9 @@ História de Usuário:
 * A fim de poder escolher qual irei responder
 
 Regras de negócio:
-
+* O participante só visualiza formulários que estão vinculados às suas turmas e destinados ao seu papel (docente ou discente);
+* Apenas formulários dentro da data de validade ficam disponíveis;
+* Formulários já respondidos deixam de aparecer na lista de pendentes.
 
 # Story Points:
 
@@ -159,8 +165,8 @@ Regras de negócio:
 | Editar/deletar template | Gustavo | 3 |
 | Importar dados do SIGAA | Elvis | 3 |
 | Atualizar com dados do SIGAA | Elvis | 8 |
-| Criar formulário | Leo | ? |
-| Visualizar formulários | Leo | ? |
+| Criar formulário | Leo | 5 |
+| Visualizar formulários | Leo | 3 |
 
 
 # Política de Branching: 
