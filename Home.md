@@ -10,8 +10,13 @@ CAMAAR wiki grupo 10
 | Rafael Medeiros de Alencar | 241020760 |
 | Leonardo Mileo Moreira Krauss Guimarães | 241032690 |
 
+Sprint 1: 
 **Scrum Master:** Rafael Medeiros de Alencar
 **Product Owner:** Élvis Corrêa Miranda Júnior
+
+Sprint 2:
+**Scrum Master:** Leonardo Mileo Moreira Krauss Guimarães
+**Product Owner:** Gustavo Alves Dias
 
 # Funcionalidades e regras de negócio:
 
