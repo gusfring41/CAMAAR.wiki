@@ -109,96 +109,43 @@ Models:
 
 Cobertura RSPEC
 
-### Cobertura dos testes referentes às models implementadas pelo grupo: 
+## Cobertura dos testes – Models
 
-### Antes das mudanças:
+| Model | Antes | Depois |
+|-------|------:|-------:|
+| `app/models/template.rb` | 83.33% | **100.00%** |
+| `app/models/usuario.rb` | 97.50% | 97.50% |
+| `app/models/administrador.rb` | 100.00% | 100.00% |
+| `app/models/application_record.rb` | 100.00% | 100.00% |
+| `app/models/campo.rb` | 100.00% | 100.00% |
+| `app/models/campo_form.rb` | 100.00% | 100.00% |
+| `app/models/curso.rb` | 100.00% | 100.00% |
+| `app/models/departamento.rb` | 100.00% | 100.00% |
+| `app/models/discente.rb` | 100.00% | 100.00% |
+| `app/models/disciplina.rb` | 100.00% | 100.00% |
+| `app/models/docente.rb` | 100.00% | 100.00% |
+| `app/models/elemento.rb` | 100.00% | 100.00% |
+| `app/models/elemento_form.rb` | 100.00% | 100.00% |
+| `app/models/formulario.rb` | 100.00% | 100.00% |
+| `app/models/resposta_elem.rb` | 100.00% | 100.00% |
+| `app/models/resposta_form.rb` | 100.00% | 100.00% |
+| `app/models/turma.rb` | 100.00% | 100.00% |
 
-app/models/template.rb 	83.33 % 	40 	24 	20 	4 	12.92
-app/models/usuario.rb 	97.50 % 	77 	40 	39 	1 	24.33
-app/models/administrador.rb 	100.00 % 	4 	3 	3 	0 	2.00
-app/models/application_record.rb 	100.00 % 	3 	2 	2 	0 	2.00
-app/models/campo.rb 	100.00 % 	6 	5 	5 	0 	2.00
-app/models/campo_form.rb 	100.00 % 	5 	4 	4 	0 	1.00
-app/models/curso.rb 	100.00 % 	6 	5 	5 	0 	2.00
-app/models/departamento.rb 	100.00 % 	7 	6 	6 	0 	2.00
-app/models/discente.rb 	100.00 % 	4 	3 	3 	0 	2.00
-app/models/disciplina.rb 	100.00 % 	6 	5 	5 	0 	2.00
-app/models/docente.rb 	100.00 % 	4 	3 	3 	0 	2.00
-app/models/elemento.rb 	100.00 % 	5 	4 	4 	0 	2.00
-app/models/elemento_form.rb 	100.00 % 	5 	4 	4 	0 	1.00
-app/models/formulario.rb 	100.00 % 	5 	4 	4 	0 	2.00
-app/models/resposta_elem.rb 	100.00 % 	6 	5 	5 	0 	1.00
-app/models/resposta_form.rb 	100.00 % 	9 	6 	6 	0 	1.00
-app/models/turma.rb 	100.00 % 	11 	7 	7 	0 	2.00
+## Cobertura dos testes – Controllers
 
-### Após mudanças: 
-
-app/models/usuario.rb 	97.50 % 	
-app/models/administrador.rb 	100.00 % 	
-app/models/application_record.rb 	100.00 % 	
-app/models/campo.rb 	100.00 % 	
-app/models/campo_form.rb 	100.00 % 	
-app/models/curso.rb 	100.00 % 	
-app/models/departamento.rb 	100.00 % 	
-app/models/discente.rb 	100.00 % 	
-app/models/disciplina.rb 	100.00 % 	
-app/models/docente.rb 	100.00 % 	
-app/models/elemento.rb 	100.00 % 	
-app/models/elemento_form.rb 	100.00 % 	
-app/models/formulario.rb 	100.00 % 	
-app/models/resposta_elem.rb 	100.00 % 	
-app/models/resposta_form.rb 	100.00 % 	
-app/models/template.rb 	100.00 % 	
-app/models/turma.rb 	100.00 % 	
-
-### Cobertura dos testes referentes aos controllers implementados pelo grupo: 
-
-### Antes das mudancas:
-
-app/controllers/formularios_controller.rb 	58.82 % 
-app/controllers/usuarios_controller.rb 	72.60 % 	
-app/controllers/definicao_senhas_controller.rb 	82.14 % 	
-app/controllers/redefinicao_senhas_controller.rb 	87.50 %
-app/controllers/templates_controller.rb 	92.00 % 	
-app/controllers/admin_controller.rb 	92.86 % 	
-app/controllers/application_controller.rb 	100.00 % 	
-app/controllers/home_controller.rb 	100.00 % 	
-app/controllers/sessions_controller.rb 	100.00 % 	
-
-### Após as mudanças: 
-
-app/controllers/templates_controller.rb 	92.00 % 	
-app/controllers/admin_controller.rb 	92.86 % 	
-app/controllers/usuarios_controller.rb 	95.89 % 	
-app/controllers/application_controller.rb 	100.00 % 
-app/controllers/definicao_senhas_controller.rb 	100.00 % 	
-app/controllers/formularios_controller.rb 	100.00 % 	
-app/controllers/home_controller.rb 	100.00 % 	
-app/controllers/redefinicao_senhas_controller.rb 	100.00 % 	
-app/controllers/sessions_controller.rb 	100.00 % 	5
+| Controller | Antes | Depois |
+|------------|------:|-------:|
+| `app/controllers/formularios_controller.rb` | 58.82% | **100.00%** |
+| `app/controllers/usuarios_controller.rb` | 72.60% | **95.89%** |
+| `app/controllers/definicao_senhas_controller.rb` | 82.14% | **100.00%** |
+| `app/controllers/redefinicao_senhas_controller.rb` | 87.50% | **100.00%** |
+| `app/controllers/templates_controller.rb` | 92.00% | 92.00% |
+| `app/controllers/admin_controller.rb` | 92.86% | 92.86% |
+| `app/controllers/application_controller.rb` | 100.00% | 100.00% |
+| `app/controllers/home_controller.rb` | 100.00% | 100.00% |
+| `app/controllers/sessions_controller.rb` | 100.00% | 100.00% |
 
 
-### Controllers
-
-| Controller | Cobertura |
-|------------|-----------|
-| | |
-| | |
-| | |
-
-### Models
-
-| Model | Cobertura |
-|-------|-----------|
-| | |
-| | |
-| | |
-
-### Cobertura Geral
-
-| Métrica | Valor |
-|---------|-------|
-| Cobertura Total | |
 
 ### Análise
 
