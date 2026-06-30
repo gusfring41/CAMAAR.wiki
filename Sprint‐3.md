@@ -1,4 +1,4 @@
-![alt](url)![alt](url)# CAMAAR Wiki - Grupo 10
+![alt](url)![alt](url)![alt](url)# CAMAAR Wiki - Grupo 10
 
 # Integrantes
 
@@ -77,6 +77,12 @@ Depois das refatorações:
 A cobertura de testes foi analisada utilizando a ferramenta SimpleCov.
 
 O objetivo estabelecido pela disciplina é obter cobertura superior a **90%** para os controllers e models implementados pelo grupo.
+
+Controllers:
+<img width="2560" height="1457" alt="1000280690" src="https://github.com/user-attachments/assets/30135287-4983-41f9-8630-03b9e86dbf27" />
+
+Models:
+<img width="2560" height="1455" alt="1000280691" src="https://github.com/user-attachments/assets/4b736188-2386-4593-bcbc-f85276ed3f0c" />
 
 ### Controllers
 
