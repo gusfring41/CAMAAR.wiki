@@ -1,4 +1,4 @@
-![alt](url)# CAMAAR Wiki - Grupo 10
+![alt](url)![alt](url)# CAMAAR Wiki - Grupo 10
 
 # Integrantes
 
@@ -47,15 +47,16 @@ Descreva brevemente quais partes do sistema sofreram refatoração.
 Nesta seção serão apresentados os resultados obtidos através da ferramenta RubyCritic, utilizada para medir o ABC Score dos métodos implementados pelo grupo.
 
 Antes das refatorações:
-<img width="2560" height="450" alt="1000280672" src="https://github.com/user-attachments/assets/52f03724-452f-41e9-90d6-c384c24fb2fb" />
 
 <img width="2560" height="450" alt="1000280671" src="https://github.com/user-attachments/assets/75718e64-e9c8-42ad-8372-c71c31b883a9" />
 
+<img width="2560" height="450" alt="1000280672" src="https://github.com/user-attachments/assets/52f03724-452f-41e9-90d6-c384c24fb2fb" />
+
 Depois das refatorações:
 
-<img width="2560" height="450" alt="1000280674" src="https://github.com/user-attachments/assets/d2b80e94-918f-46aa-86b8-be043fd92041" />
-
 <img width="2560" height="450" alt="1000280673" src="https://github.com/user-attachments/assets/8a7c1473-d4a3-4bd2-9e00-f131c37b6270" />
+
+<img width="2560" height="450" alt="1000280674" src="https://github.com/user-attachments/assets/d2b80e94-918f-46aa-86b8-be043fd92041" />
 
 ### Tabela
 
@@ -141,6 +142,15 @@ Cada método documentado contém:
 - Os parâmetros recebidos (quando houver);
 - O valor retornado;
 - Os possíveis efeitos colaterais (alterações no banco de dados, redirecionamentos etc.).
+
+Antes:
+
+<img width="335" height="203" alt="1000280682 (1)" src="https://github.com/user-attachments/assets/6a77a35d-7709-4c64-892e-a8065425d5b5" />
+
+Depois:
+
+<img width="348" height="233" alt="1000280683 (1)" src="https://github.com/user-attachments/assets/e78bf332-403e-4af2-aa3b-a2ddbd1bc9b4" />
+
 
 ### Estatísticas
 
