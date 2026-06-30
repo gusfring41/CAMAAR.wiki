@@ -45,10 +45,17 @@ Descreva brevemente quais partes do sistema sofreram refatoração.
 ## 1. ABC Score (RubyCritic)
 
 Nesta seção serão apresentados os resultados obtidos através da ferramenta RubyCritic, utilizada para medir o ABC Score dos métodos implementados pelo grupo.
-<img width="2560" height="400" alt="1000280672" src="https://github.com/user-attachments/assets/52f03724-452f-41e9-90d6-c384c24fb2fb" />
 
-<img width="2560" height="400" alt="1000280671" src="https://github.com/user-attachments/assets/75718e64-e9c8-42ad-8372-c71c31b883a9" />
+Antes das refatorações:
+<img width="2560" height="450" alt="1000280672" src="https://github.com/user-attachments/assets/52f03724-452f-41e9-90d6-c384c24fb2fb" />
 
+<img width="2560" height="450" alt="1000280671" src="https://github.com/user-attachments/assets/75718e64-e9c8-42ad-8372-c71c31b883a9" />
+
+Depois das refatorações:
+
+<img width="2560" height="450" alt="1000280674" src="https://github.com/user-attachments/assets/d2b80e94-918f-46aa-86b8-be043fd92041" />
+
+<img width="2560" height="450" alt="1000280673" src="https://github.com/user-attachments/assets/8a7c1473-d4a3-4bd2-9e00-f131c37b6270" />
 
 ### Tabela
 
