@@ -61,11 +61,21 @@ Depois das refatorações:
 ### Tabela
 
 | Classe | Método | ABC Antes | ABC Depois | Situação |
-|---------|---------|-----------|-------------|----------|
-| | | | | |
-| | | | | |
-| | | | | |
+|--------|--------|----------:|-----------:|----------|
+| `SigaaImporter` | Classe | F (326.93) | D (204.80) | **Melhorou** |
+| `UsuariosController` | Classe | F (164.61) | F (164.61) | Manteve |
+| `AdminController` | Classe | D (192.56) | C (136.93) | **Melhorou** |
+| `TemplatesController` | Classe | D (92.36) | C (81.47) | **Melhorou** |
+| `RedefinicaoSenhasController` | Classe | D (58.39) | B (58.39) | **Melhorou** |
+| `CampoFormsController` | Classe | F (53.58) | F (53.58) | Manteve |
+| `CamposController` | Classe | F (53.58) | F (53.58) | Manteve |
+| `CursosController` | Classe | F (53.58) | F (53.58) | Manteve |
+| `DepartamentosController` | Classe | F (53.58) | F (53.58) | Manteve |
+| `DiscentesController` | Classe | F (53.58) | F (53.58) | Manteve |
+| `DisciplinasController` | Classe | F (53.58) | F (53.58) | Manteve |
+| `DocentesController` | Classe | F (53.58) | F (53.58) | Manteve |
 
+> **Observação:** Embora fosse possível reduzir ainda mais a complexidade dos controllers por meio da extração de lógica para novos serviços, concerns ou classes auxiliares, essa abordagem não foi adotada. Essa refatoração resultaria em um aumento da fragmentação da lógica da aplicação, introduzindo outro tipo de débito técnico relacionado à sobreengenharia e ao excesso de indireções. Dessa forma, optou-se por manter a lógica coesa nos controllers, realizando apenas as refatorações necessárias para eliminar os code smells identificados sem comprometer a manutenibilidade do projeto.
 
 
 ### Mudanças realizadas
@@ -90,7 +100,19 @@ app/services/sigaa_importer.rb
 
 ### Análise
 
-*(Adicionar análise dos resultados.)*
+*## Análise Final
+
+As refatorações realizadas tiveram como principal objetivo reduzir os *code smells* identificados pela ferramenta de análise estática, preservando o comportamento funcional da aplicação e aumentando sua manutenibilidade. De modo geral, os resultados demonstram uma melhora significativa na qualidade estrutural dos principais componentes do sistema.
+
+O **SigaaImporter** apresentou a evolução mais expressiva, passando da classificação **F** para **D**. Essa melhora foi obtida principalmente pela eliminação de código duplicado, padronização da lógica de importação de membros, substituição de variáveis com nomes pouco descritivos, remoção de *data clumps* e unificação de métodos equivalentes. Apesar de ainda possuir alta complexidade, o serviço tornou-se mais modular, legível e de manutenção mais simples.
+
+Nos **controllers** refatorados também foram observadas melhorias importantes. O **AdminController** evoluiu de **D** para **C**, enquanto o **TemplatesController** passou de **D** para **C** e o **RedefinicaoSenhasController** de **D** para **B**. Essas melhorias foram consequência da remoção de código duplicado, eliminação de *control parameters*, redução de chamadas duplicadas de métodos e extração de trechos complexos para métodos auxiliares, diminuindo a complexidade dos métodos públicos.
+
+Além disso, a cobertura de testes foi mantida ou ampliada durante todo o processo de refatoração. Destaca-se que o **Template** passou de **83,33%** para **100%** de cobertura entre as *models*, enquanto diversos *controllers* anteriormente com cobertura parcial passaram a atingir **100%**, garantindo maior confiabilidade para as alterações realizadas.
+
+Embora alguns componentes permaneçam classificados como **F**, isso não significa necessariamente baixa qualidade do código produzido nesta etapa. Em diversos casos, essas classes pertencem a partes da aplicação que extrapolam o escopo das refatorações realizadas ou exigiriam alterações arquiteturais significativamente maiores para reduzir sua complexidade.
+
+Por fim, optou-se por **não desacoplar ainda mais os controllers** em novos serviços, *concerns* ou classes auxiliares apenas para reduzir métricas de complexidade. Apesar de essa abordagem melhorar determinados indicadores da ferramenta, ela introduziria outro tipo de débito técnico, aumentando a fragmentação da lógica de negócio, a quantidade de indireções e a sobreengenharia da solução. Dessa forma, buscou-se um equilíbrio entre redução dos *code smells*, legibilidade e facilidade de manutenção, priorizando refatorações que efetivamente agregassem valor ao projeto sem comprometer sua arquitetura.*
 
 ---
 
