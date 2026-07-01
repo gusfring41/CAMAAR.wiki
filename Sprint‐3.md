@@ -43,7 +43,6 @@ As funcionalidades desenvolvidas nas sprints anteriores permaneceram inalteradas
 | Models | A model `Template` apresentava cobertura de testes inferior à meta estabelecida pela disciplina. | Implementação de novos testes unitários cobrindo cenários anteriormente não testados. | Cobertura da model `Template` aumentada de **83,33%** para **100%**, fazendo com que praticamente todas as models do grupo atingissem cobertura máxima. |
 | Testes (RSpec/SimpleCov) | Diversos controllers possuíam cobertura inferior ao mínimo exigido pela disciplina. | Implementação de novos testes de **Happy Path** e **Sad Path** para controllers e models, cobrindo cenários de sucesso e falha. | Todos os controllers desenvolvidos pelo grupo passaram a apresentar cobertura superior a **90%**, sendo a maioria com **100%** de cobertura. |
 | Documentação (RDoc) | Grande quantidade de classes e métodos implementados pelo grupo não possuía documentação. | Documentação das classes e métodos utilizando o padrão RDoc, incluindo descrição, parâmetros, retorno e efeitos colaterais quando aplicável. | Cobertura da documentação aumentada de **42,23%** para **71,37%**, reduzindo significativamente a quantidade de elementos não documentados e facilitando futuras manutenções. |
-```
 ---
 
 # Métricas de Qualidade
