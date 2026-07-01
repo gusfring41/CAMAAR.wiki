@@ -284,8 +284,6 @@ Apesar da melhoria expressiva, ainda existem oportunidades de evolução, especi
 
 # Comparação Antes × Depois da Refatoração
 
-# Comparação Antes × Depois da Refatoração
-
 | Métrica | Antes | Depois |
 |---------|-------:|--------:|
 | Maior complexidade (RubyCritic) | **326.93 (SigaaImporter)** | **204.80 (SigaaImporter)** |
@@ -305,7 +303,6 @@ Apesar da melhoria expressiva, ainda existem oportunidades de evolução, especi
 
 # Dificuldades Encontradas
 
-# Dificuldades Encontradas
 
 Durante a sprint foram encontrados alguns desafios importantes:
 
@@ -320,8 +317,6 @@ Durante a sprint foram encontrados alguns desafios importantes:
 Conforme orientação da monitoria da disciplina, **a análise da Complexidade Ciclomática utilizando a gema Saikuro não foi realizada**, devido à incompatibilidade da ferramenta com a versão atual do Ruby utilizada pelo projeto. Dessa forma, o item correspondente foi desconsiderado nesta entrega.
 
 ---
-
-# Conclusão
 
 # Conclusão
 
